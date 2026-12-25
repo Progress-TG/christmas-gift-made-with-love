@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#350d19">
+  <title>A Christmas Wrapped in Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow-layer" aria-hidden="true"></div>
+
+  <main>
+    <!-- PAGE 1: OPENING -->
+    <section class="page opening-page active" id="opening" aria-labelledby="opening-title">
+      <div class="opening-grain" aria-hidden="true"></div>
+      <div class="opening-content">
+        <p class="eyebrow">25 DÉCEMBRE · 2026</p>
+        <h1 id="opening-title">Joyeux<br>Noël</h1>
+        <p class="script-line">with love</p>
+        <div class="gold-rule"><span>✦</span></div>
+        <p class="opening-note">Une petite surprise rien que pour toi.</p>
+        <button class="gold-button" id="begin-button">Ouvre ta surprise de Noël <span>↗</span></button>
+      </div>
+      <p class="page-signature">For you, with all my heart.</p>
+    </section>
+
+    <!-- PAGE 2: CHRISTMAS TREE + GIFTS -->
+    <section class="page tree-page" id="tree-page" aria-labelledby="tree-title">
+      <header class="tree-header">
+        <p class="eyebrow">UN PEU DE MAGIE DE NOËL</p>
+        <h2 id="tree-title">Pour toi, mon amour</h2>
+        <p class="tree-instruction">Choisis un cadeau, mon amour. Chacun renferme un petit morceau de mon cœur.</p>
+      </header>
+
+      <div class="scene">
+        <div class="tree-glow" aria-hidden="true"></div>
+        <div class="tree-wrap" aria-label="A decorated Christmas tree">
+          <div class="tree-star">✦</div>
+          <div class="tree-topper-glow"></div>
+          <div class="tree-layer layer-one"></div>
+          <div class="tree-layer layer-two"></div>
+          <div class="tree-layer layer-three"></div>
+          <div class="tree-layer layer-four"></div>
+          <div class="tree-trunk"></div>
+          <div class="tree-garland garland-one"></div>
+          <div class="tree-garland garland-two"></div>
+          <div class="tree-garland garland-three"></div>
+          <div class="tree-bow bow-one"><i></i></div>
+          <div class="tree-bow bow-two"><i></i></div>
+          <div class="tree-bow bow-three"><i></i></div>
+          <span class="bauble b1"></span><span class="bauble b2"></span>
+          <span class="bauble b3"></span><span class="bauble b4"></span>
+          <span class="bauble b5"></span><span class="bauble b6"></span>
+          <span class="bauble b7"></span><span class="bauble b8"></span>
+          <span class="bauble b9"></span><span class="bauble b10"></span>
+          <span class="bauble b11"></span><span class="bauble b12"></span>
+          <span class="tree-light l1"></span><span class="tree-light l2"></span>
+          <span class="tree-light l3"></span><span class="tree-light l4"></span>
+          <span class="tree-light l5"></span><span class="tree-light l6"></span>
+          <span class="tree-light l7"></span><span class="tree-light l8"></span>
+          <span class="tree-light l9"></span><span class="tree-light l10"></span>
+        </div>
+
+        <div class="gift-area" id="gift-area" aria-label="Twelve Christmas presents"></div>
+      </div>
+
+      <div class="tree-footer">
+        <p id="gift-progress">12 petits cadeaux, préparés avec amour.</p>
+        <button class="text-button" id="finish-button">Découvrir ta dernière surprise <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- PAGE 3: FINAL -->
+    <section class="page final-page" id="final-page" aria-labelledby="final-title">
+      <div class="final-card">
+        <p class="eyebrow">UN DERNIER PETIT MOT</p>
+        <div class="final-star">✦</div>
+        <h2 id="final-title">Joyeux<br>Noël, Riche</h2>
+        <p class="script-line">with all my love</p>
+        <div class="gold-rule"><span>♥</span></div>
+        <p class="final-message">Même à des kilomètres, j’espère que tu t’es senti un peu plus près de moi aujourd’hui.</p>
+        <p class="final-french">Je t’aime, mon amour. Joyeux Noël.</p>
+        <p class="final-signoff">Je t’envoie mille câlins et bisous,</p>
+        <p class="signature">Ta Wifey ♥</p>
+        <button class="gold-button restart-button" id="restart-button">Retourner à notre sapin de Noël</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- LETTER MODAL -->
+  <div class="letter-overlay" id="letter-overlay" aria-hidden="true">
+    <div class="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+      <button class="close-letter" id="close-letter" aria-label="Fermer la lettre">×</button>
+      <p class="eyebrow">UN PETIT CADEAU POUR TOI</p>
+      <div class="letter-flourish">✦</div>
+      <h2 id="letter-title"></h2>
+      <div class="letter-divider"></div>
+      <div class="letter-body" id="letter-body"></div>
+      <p class="letter-end">Avec tout mon amour, toujours ♥</p>
+      <button class="gold-button letter-close-button" id="letter-close-button">Fermer ta lettre</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
